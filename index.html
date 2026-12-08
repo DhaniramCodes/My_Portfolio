@@ -409,17 +409,7 @@
             </div>
           </div>
 
-          <div>
-            <p class="eyebrow">Work Experience</p>
-            <h2>Internship Experience</h2>
-            <div class="info-item">
-              <span class="info-period">2022 – 2024</span>
-              <h3>Assistant Teacher (Intern)</h3>
-              <p>
-                Assisted students and teachers with lesson delivery during study gap, building clear communication, leadership, and time-management skills that support teamwork on design and web projects.
-              </p>
-            </div>
-          </div>
+          
         </div>
       </div>
     </section>
@@ -562,6 +552,8 @@
     tabs.forEach((tab) => {
       tab.addEventListener('click', () => {
         const targetId = tab.getAttribute('data-target');
+        const activePanel = document.getElementById(targetId);
+        const isAlreadyOpen = tab.classList.contains('is-active');
 
         tabs.forEach((t) => {
           t.classList.remove('is-active');
@@ -573,11 +565,9 @@
           panel.hidden = true;
         });
 
-        tab.classList.add('is-active');
-        tab.setAttribute('aria-selected', 'true');
-
-        const activePanel = document.getElementById(targetId);
-        if (activePanel) {
+        if (!isAlreadyOpen && activePanel) {
+          tab.classList.add('is-active');
+          tab.setAttribute('aria-selected', 'true');
           activePanel.hidden = false;
           activePanel.classList.add('is-visible');
         }
