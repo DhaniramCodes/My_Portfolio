@@ -14,16 +14,16 @@
   <!-- ================= HEADER ================= -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">
+      <a href="#home" class="brand">
         <img src="images/logo-icon.jpg" alt="Dhaniram Tharu DT Logo" class="brand-logo" />
         <span class="brand-name">Dhaniram<span class="brand-accent">.</span></span>
       </a>
       <nav aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="skills.html">Skills &amp; Courses</a></li>
-          <li><a href="contact.html" class="nav-cta">Contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills &amp; Courses</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -31,20 +31,20 @@
 
   <main>
     <!-- ================= HERO SECTION ================= -->
-    <section class="hero surface-canvas">
+    <section id="home" class="hero surface-canvas">
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="name-banner">Hello, I'm <br />Dhaniram Tharu</div>
           <p class="eyebrow">UI/UX Designer &amp; Graphic Designer • BSc.IT Student</p>
           <h1>
-            Transforming ideas into compelling <span class="serif-italic">visual systems</span> and striking graphics.
+            Designing <span class="serif-italic">visual systems</span> and expressive graphics in Figma &amp; Photoshop.
           </h1>
           <p class="hero-lead">
             I’m a BSc.IT student at Techspire College in Kathmandu, Nepal, focused on UI/UX and graphic design. I shape intuitive web and mobile interfaces, posters, and brand visuals with careful attention to typography, color balance, and layout hierarchy.
           </p>
           <div class="hero-actions">
-            <a href="projects.html" class="btn btn-dark">Explore Design Work →</a>
-            <a href="skills.html" class="btn btn-light">Skills &amp; Courses</a>
+            <a href="#projects" class="btn btn-dark">Explore Design Work ↓</a>
+            <a href="#contact" class="btn btn-light">Get In Touch</a>
           </div>
         </div>
 
@@ -61,55 +61,452 @@
       </div>
     </section>
 
-    <!-- ================= DESIGN FOCUS & PORTFOLIO OVERVIEW ================= -->
-    <section class="section surface-warm">
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section surface-warm">
       <div class="container">
         <div class="section-top">
-          <p class="eyebrow">Design Direction</p>
-          <h2>UI/UX &amp; Graphic Design Focus</h2>
+          <p class="eyebrow">Curated Design Portfolio</p>
+          <h2>Selected <span class="serif-italic">Design Work</span></h2>
+          <p class="section-lead">
+            Tap a category below to inspect my UI/UX interface design in Figma or visual communication layouts crafted in Adobe Photoshop.
+          </p>
         </div>
 
-        <div class="overview-grid">
-          <a href="projects.html" class="overview-card">
-            <div class="card-icon-badge figma-tint" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <!-- Interactive Discipline Switcher Buttons (Starts Unselected) -->
+        <div class="discipline-selector" role="tablist" aria-label="Project Categories">
+          <button
+            type="button"
+            class="discipline-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-figma"
+            data-target="panel-figma"
+          >
+            <span class="tab-icon figma-tint" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
                 <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
                 <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
                 <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
                 <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
               </svg>
-            </div>
-            <h3>UI/UX &amp; Graphic Projects</h3>
-            <p>Explore my Ring Nepal women’s accessories Figma e-commerce interface, visual hierarchy, and system &amp; device design work.</p>
-            <span class="card-link">Open Projects Page →</span>
-          </a>
+            </span>
+            <span class="tab-text">
+              <strong>Figma Projects</strong>
+              <small>UI/UX Interfaces &amp; Design Systems</small>
+            </span>
+            <span class="tab-arrow">View →</span>
+          </button>
 
-          <a href="skills.html" class="overview-card">
-            <div class="card-icon-badge code-tint" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                <path d="M3 9h18"></path>
-                <path d="M9 21V9"></path>
-              </svg>
-            </div>
-            <h3>Design Skills &amp; Courses</h3>
-            <p>Click any UI/UX, graphic design, web layout, or academic course item to read a concise breakdown below it.</p>
-            <span class="card-link">Open Skills &amp; Courses →</span>
-          </a>
-
-          <a href="contact.html" class="overview-card">
-            <div class="card-icon-badge mail-tint" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </div>
-            <h3>Internship &amp; Contact</h3>
-            <p>Available for UI/UX Designer and Graphic Designer internships where visual storytelling and clean layout structure matter.</p>
-            <span class="card-link">Open Contact Page →</span>
-          </a>
+          <button
+            type="button"
+            class="discipline-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-photoshop"
+            data-target="panel-photoshop"
+          >
+            <span class="tab-icon ps-tint" aria-hidden="true">
+              <span style="font-weight: 800; font-size: 0.9rem; letter-spacing: -0.03em;">Ps</span>
+            </span>
+            <span class="tab-text">
+              <strong>Graphic Design (Photoshop)</strong>
+              <small>Advertising Posters &amp; Social Visuals</small>
+            </span>
+            <span class="tab-arrow">View →</span>
+          </button>
         </div>
+
+        <!-- PANEL 1: FIGMA PROJECTS (Hidden Until Clicked) -->
+        <div id="panel-figma" class="discipline-panel" role="tabpanel" hidden>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">UI/UX Design • Figma</p>
+              <h3>Completed Figma Projects</h3>
+            </div>
+            <span class="panel-count">01 Featured Case Study</span>
+          </div>
+
+          <article class="project-card">
+            <div class="project-visual">
+              <div class="browser-mockup">
+                <div class="browser-dots">
+                  <span></span><span></span><span></span>
+                  <small>Ring Nepal — Figma UI &amp; Visual Layout</small>
+                  <span class="scroll-pill">Scroll inside frame ↕</span>
+                </div>
+                <div class="figma-scroll-viewport" aria-label="Scrollable Ring Nepal Figma design preview">
+                  <img src="images/ring-nepal-home.jpg" alt="Ring Nepal women accessories e-commerce homepage design" />
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-field-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
+                  <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
+                  <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
+                  <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
+                  <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+                </svg>
+                <span>Figma UI/UX &amp; Design System • 2026</span>
+              </div>
+              <h3>Ring Nepal® — Women’s Accessories E-Commerce UI</h3>
+              <p>
+                Designed a responsive online shopping experience tailored for women’s jewelry and accessories in Figma. Built with reusable component tokens, clear category hierarchy, and high-trust conversion cues.
+              </p>
+              <ul class="detail-bullets">
+                <li><strong>Color &amp; Type Harmony:</strong> Warm gold accents paired with expressive serif display headings and clean sans-serif body text.</li>
+                <li><strong>User Flow &amp; Clarity:</strong> Predictive search, quick wishlist/cart access, clear primary actions, and shipping/return trust indicators.</li>
+              </ul>
+              <div class="chip-list">
+                <span>Figma</span>
+                <span>UI/UX Design</span>
+                <span>Design Tokens</span>
+                <span>Visual Hierarchy</span>
+                <span>Responsive UI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- PANEL 2: GRAPHIC DESIGN (PHOTOSHOP) (Hidden Until Clicked) -->
+        <div id="panel-photoshop" class="discipline-panel" role="tabpanel" hidden>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Visual Communication • Adobe Photoshop</p>
+              <h3>Graphic Design Projects</h3>
+            </div>
+            <span class="panel-count">02 Selected Works</span>
+          </div>
+
+          <div class="graphic-grid">
+            <!-- Graphic Project 1 -->
+            <article class="graphic-card">
+              <div class="graphic-poster-frame">
+                <img src="images/photoshop-poster-1.jpg" alt="Commercial Promotional Poster designed in Adobe Photoshop" />
+              </div>
+              <div class="graphic-card-body">
+                <div class="project-field-badge">
+                  <span>Adobe Photoshop • Brand &amp; Promotional Poster</span>
+                </div>
+                <h3>Commercial Service &amp; Recruitment Poster</h3>
+                <p>
+                  Crafted a high-impact promotional visual combining bold typographic hierarchy, structured grid alignment, and color-balanced visual focal points for digital social campaigns.
+                </p>
+                <div class="chip-list">
+                  <span>Adobe Photoshop</span>
+                  <span>Poster Layout</span>
+                  <span>Typography</span>
+                  <span>Color Grading</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Graphic Project 2 -->
+            <article class="graphic-card">
+              <div class="graphic-poster-frame">
+                <img src="images/photoshop-poster-2.jpg" alt="Social Media Campaign Visual designed in Adobe Photoshop" />
+              </div>
+              <div class="graphic-card-body">
+                <div class="project-field-badge">
+                  <span>Adobe Photoshop • Social Media Campaign</span>
+                </div>
+                <h3>Marketing Banner &amp; Campaign Visual</h3>
+                <p>
+                  Designed a clean, scroll-stopping social media post using layered photo compositing, subject isolation, and clear call-to-action framing tailored for engagement.
+                </p>
+                <div class="chip-list">
+                  <span>Adobe Photoshop</span>
+                  <span>Social Media Graphic</span>
+                  <span>Photo Compositing</span>
+                  <span>Visual Hierarchy</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS, COURSES & EDUCATION ================= -->
+    <section id="skills" class="section surface-stone">
+      <div class="container">
+        <div class="section-top">
+          <p class="eyebrow">Interactive Toolkit</p>
+          <h2>Design &amp; Web Skills <span class="serif-italic">(Click to Expand)</span></h2>
+        </div>
+
+        <div class="interactive-skills-grid">
+          <!-- Skill 1: UI/UX Design -->
+          <details class="skill-accordion" open>
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo figma-tint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
+                    <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
+                    <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
+                    <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
+                    <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+                  </svg>
+                </span>
+                <strong>UI/UX Design (Figma)</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Designing user-friendly website and mobile app interfaces in Figma, structuring navigation, design tokens, and visual hierarchy—applied in the Ring Nepal e-commerce UI.
+            </p>
+          </details>
+
+          <!-- Skill 2: Graphic Design -->
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo orange-tint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="13.5" cy="6.5" r=".5"></circle>
+                    <circle cx="17.5" cy="10.5" r=".5"></circle>
+                    <circle cx="8.5" cy="7.5" r=".5"></circle>
+                    <circle cx="6.5" cy="12.5" r=".5"></circle>
+                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+                  </svg>
+                </span>
+                <strong>Graphic Design (Photoshop)</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Creating balanced visual compositions, brand marks, promotional posters, and color/typography harmony in Adobe Photoshop for digital and print campaigns.
+            </p>
+          </details>
+
+          <!-- Skill 3: HTML & CSS -->
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo code-tint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <strong>HTML &amp; CSS</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Confident in writing semantic HTML5 and responsive CSS3 (Flexbox, Grid, spacing, and visual styling) to bring design concepts to life in the browser.
+            </p>
+          </details>
+
+          <!-- Skill 4: Bootstrap -->
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo purple-tint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                    <path d="M9 8h4a2 2 0 0 1 0 4H9V8zm0 4h4.5a2 2 0 0 1 0 4H9v-4z"></path>
+                  </svg>
+                </span>
+                <strong>Bootstrap</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Using Bootstrap’s responsive grid and interface components to structure adaptable layouts quickly across screen sizes.
+            </p>
+          </details>
+
+          <!-- Skill 5: MySQL & Git -->
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo green-tint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                  </svg>
+                </span>
+                <strong>MySQL &amp; Git</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Foundational relational database tables/queries with MySQL and version tracking of design and web files via Git and GitHub.
+            </p>
+          </details>
+        </div>
+
+        <!-- Courses & Certifications -->
+        <div class="section-top" style="margin-top: 3.5rem;">
+          <p class="eyebrow">Academic Courses &amp; Certificates</p>
+          <h2>Courses &amp; Certifications</h2>
+        </div>
+
+        <div class="interactive-skills-grid">
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo figma-tint">UI</span>
+                <strong>UI/UX &amp; Graphic Design Focus</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Covered layout hierarchy, color harmony, typography pairing, wireframing, and designing intuitive web and mobile screens in Figma and Photoshop.
+            </p>
+          </details>
+
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo code-tint">&lt;/&gt;</span>
+                <strong>HTML &amp; CSS Web Development</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Focused on building clean page structures, responsive grids, navigation bars, and cohesive visual styling using HTML and CSS.
+            </p>
+          </details>
+
+          <details class="skill-accordion">
+            <summary>
+              <span class="skill-title-wrap">
+                <span class="skill-logo blue-tint">IT</span>
+                <strong>BSc.IT Core Modules (Techspire College)</strong>
+              </span>
+              <span class="toggle-plus">+</span>
+            </summary>
+            <p class="skill-desc">
+              Studying Web Technologies, Human-Computer Interaction, and system design within my BSc.IT degree (2024 – Present).
+            </p>
+          </details>
+        </div>
+
+        <!-- Education & Internship Experience -->
+        <div class="about-grid" style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--line);">
+          <div>
+            <p class="eyebrow">Academic Path</p>
+            <h2>Education</h2>
+            <div class="info-item">
+              <span class="info-period">2024 – Present</span>
+              <h3>BSc.IT — Techspire College</h3>
+              <p>Web Technologies, Human-Computer Interaction &amp; System Design.</p>
+            </div>
+            <div class="info-item">
+              <span class="info-period">2020 – 2022</span>
+              <h3>Secondary Education — United Educational Academy</h3>
+            </div>
+            <div class="info-item">
+              <span class="info-period">2008 – 2020</span>
+              <h3>Primary &amp; Secondary — Little Angels' Secondary School</h3>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow">Work Experience</p>
+            <h2>Internship Experience</h2>
+            <div class="info-item">
+              <span class="info-period">2022 – 2024</span>
+              <h3>Assistant Teacher (Intern)</h3>
+              <p>
+                Assisted students and teachers with lesson delivery during study gap, building clear communication, leadership, and time-management skills that support teamwork on design and web projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section surface-warm">
+      <div class="container contact-page-grid">
+        <div>
+          <p class="eyebrow">Let’s Collaborate</p>
+          <h2>Get In <span class="serif-italic">Touch</span></h2>
+          <p class="section-lead" style="margin-bottom: 1.75rem;">
+            Looking for a UI/UX Designer or Graphic Designer intern? Reach out directly via email, phone, or send a quick message below.
+          </p>
+
+          <div class="contact-cards-stack">
+            <a href="mailto:dhaniramtharu384@gmail.com" class="contact-detail-card">
+              <span class="skill-logo mail-tint" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <div>
+                <small>Email</small>
+                <strong>dhaniramtharu384@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:+9779816513135" class="contact-detail-card">
+              <span class="skill-logo green-tint" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <small>Phone / WhatsApp</small>
+                <strong>+977 9816513135</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/DhaniramCodes" target="_blank" rel="noopener noreferrer" class="contact-detail-card">
+              <span class="skill-logo figma-tint" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                </svg>
+              </span>
+              <div>
+                <small>GitHub</small>
+                <strong>github.com/DhaniramCodes ↗</strong>
+              </div>
+            </a>
+
+            <div class="contact-detail-card">
+              <span class="skill-logo orange-tint" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <small>Location</small>
+                <strong>Kathmandu / Kohalpur, Nepal</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="light-contact-form" action="mailto:dhaniramtharu384@gmail.com" method="post" enctype="text/plain">
+          <h3>Send a Direct Message</h3>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="Name" placeholder="e.g., Sita Sharma" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="Email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-role">Opportunity Type</label>
+            <input type="text" id="sender-role" name="Opportunity" placeholder="UI/UX Internship, Graphic Design, Freelance..." />
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="Message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark" style="width: 100%;">Send Message →</button>
+        </form>
       </div>
     </section>
   </main>
@@ -118,12 +515,12 @@
   <footer class="footer surface-dark">
     <div class="container footer-grid">
       <div class="footer-brand-col">
-        <a href="index.html" class="brand footer-brand">
+        <a href="#home" class="brand footer-brand">
           <img src="images/logo-icon.jpg" alt="Dhaniram Tharu DT Logo" class="brand-logo" />
-          <span class="brand-name" style="color: #FFFFFF;">Dhaniram Tharu<span class="brand-accent">.</span></span>
+          <span class="brand-name" style="color: #FFFFFF;">Dhaniram<span class="brand-accent">.</span></span>
         </a>
         <p class="footer-copy">
-          BSc.IT student at Techspire College focused on UI/UX design, graphic design, and responsive HTML &amp; CSS layouts. Open to internships.
+          BSc.IT student at Techspire College focused on UI/UX design in Figma, graphic design in Photoshop, and responsive HTML &amp; CSS layouts.
         </p>
         <div class="availability-pill">
           <span class="status-dot"></span> Available for UI/UX &amp; Graphic Design Internships
@@ -131,12 +528,12 @@
       </div>
 
       <div class="footer-links-col">
-        <h4>Pages</h4>
+        <h4>Sections</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="skills.html">Skills &amp; Courses</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills &amp; Courses</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
 
@@ -145,17 +542,48 @@
         <ul>
           <li><a href="mailto:dhaniramtharu384@gmail.com">dhaniramtharu384@gmail.com</a></li>
           <li><a href="tel:+9779816513135">+977 9816513135</a></li>
-          <li><a href="https://www.linkedin.com/in/dhaniram-tharu-563141399" target="_blank" rel="noopener noreferrer">linkedin ↗</a></li>
-          <li>Kohalpur, Banke, Nepal</li>
+          <li><a href="https://www.linkedin.com/in/dhaniram-tharu-563141399" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+          <li>Kathmandu / Kohalpur, Nepal</li>
         </ul>
       </div>
     </div>
 
     <div class="container footer-bottom">
       <p>© 2026 Dhaniram Tharu. UI/UX &amp; Graphic Design Portfolio built with HTML5 &amp; CSS3.</p>
-      <a href="#" class="back-top">Back to top ↑</a>
+      <a href="#home" class="back-top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Lightweight Project Tab Switcher -->
+  <script>
+    const tabs = document.querySelectorAll('.discipline-tab');
+    const panels = document.querySelectorAll('.discipline-panel');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetId = tab.getAttribute('data-target');
+
+        tabs.forEach((t) => {
+          t.classList.remove('is-active');
+          t.setAttribute('aria-selected', 'false');
+        });
+
+        panels.forEach((panel) => {
+          panel.classList.remove('is-visible');
+          panel.hidden = true;
+        });
+
+        tab.classList.add('is-active');
+        tab.setAttribute('aria-selected', 'true');
+
+        const activePanel = document.getElementById(targetId);
+        if (activePanel) {
+          activePanel.hidden = false;
+          activePanel.classList.add('is-visible');
+        }
+      });
+    });
+  </script>
 
 </body>
 </html>
