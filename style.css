@@ -447,7 +447,130 @@ h3 {
   flex-shrink: 0;
 }
 
-/* Scrollable Figma Artboard Frame */
+/* =========================================================
+   INTERACTIVE DISCIPLINE TABS & PROJECT PANELS
+   ========================================================= */
+.discipline-selector {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.15rem;
+  margin-top: 2rem;
+  max-width: 780px;
+}
+
+.discipline-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  text-align: left;
+  background: #FFFFFF;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discipline-tab:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.discipline-tab.is-active {
+  border-color: var(--accent);
+  background: #FFFDF9;
+  box-shadow: 0 10px 24px rgba(168, 118, 62, 0.12);
+}
+
+.tab-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ps-tint {
+  background: #001E36;
+  color: #31A8FF;
+}
+
+.tab-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tab-text strong {
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.tab-text small {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.tab-arrow {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.panel-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.panel-header h2 {
+  margin-bottom: 0;
+}
+
+.panel-count {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.discipline-panel {
+  animation: fadePanel 0.28s ease;
+}
+
+@keyframes fadePanel {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollable Figma Frame */
+.scroll-pill {
+  margin-left: auto;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid #E4C9A4;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 .figma-scroll-viewport {
   width: 100%;
   max-height: 360px;
@@ -460,71 +583,63 @@ h3 {
 .figma-scroll-viewport img {
   width: 100%;
   height: auto;
-  display: block;
 }
 
-/* Clean subtle scrollbar for desktop browsers */
-.figma-scroll-viewport::-webkit-scrollbar {
-  width: 7px;
+/* Photoshop Graphic Design Grid */
+.graphic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
 }
 
-.figma-scroll-viewport::-webkit-scrollbar-track {
-  background: #F4F4F5;
+.graphic-card {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(24, 24, 27, 0.05);
+  display: flex;
+  flex-direction: column;
 }
 
-.figma-scroll-viewport::-webkit-scrollbar-thumb {
-  background: #C8B7A1;
-  border-radius: 999px;
-}
-
-.figma-scroll-viewport::-webkit-scrollbar-thumb:hover {
-  background: var(--accent);
-}
-
-.iot-visual {
-  background: linear-gradient(135deg, #1E242B 0%, #2C3540 100%);
-  color: #FFFFFF;
-}
-
-.iot-graphic-card {
-  text-align: center;
-  padding: 1.5rem;
-}
-
-.iot-icon-circle {
-  width: 68px;
-  height: 68px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+.graphic-poster-frame {
+  background: #EAE4DC;
+  padding: 1.25rem;
+  aspect-ratio: 4 / 3;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 1rem;
-  color: #DFB077;
+  overflow: hidden;
 }
 
-.iot-graphic-card p {
-  color: #CBD5E1;
-  font-size: 0.88rem;
-  margin-bottom: 1.25rem;
+.graphic-poster-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-.iot-flow-pills {
+.graphic-card-body {
+  padding: 1.65rem;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.45rem;
-  font-size: 0.78rem;
-  font-weight: 600;
+  flex-direction: column;
+  flex: 1;
 }
 
-.iot-flow-pills span:not(:nth-child(even)) {
-  background: rgba(255, 255, 255, 0.12);
-  padding: 0.3rem 0.65rem;
-  border-radius: 6px;
+.graphic-card-body p {
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  margin-bottom: 1.25rem;
+  flex: 1;
 }
 
+@media (max-width: 880px) {
+  .discipline-selector,
+  .graphic-grid {
+    grid-template-columns: 1fr;
+  }
+}
 .project-body {
   padding: 2.25rem;
   display: flex;
